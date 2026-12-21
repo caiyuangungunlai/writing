@@ -1,5 +1,8 @@
 # 不做又一个搜索机器人：白泽全球资源索引的启动逻辑
 
+> 🤖 **机器人已上线，直接体验：[@BaizeGlobalIndexBot](https://t.me/BaizeGlobalIndexBot)** —— 搜索资源、免费提交收录、付费推荐位都在里面。资源自动更新机制（提交自动校验、种子定期核验、广告到期自动下线）见仓库 [docs/AUTOMATION.md](https://github.com/caiyuangungunlai/baize-tg-index/blob/main/docs/AUTOMATION.md)。
+
+
 > opc|白泽 · BAIZE TG INDEX 项目001
 > 借AI之翼，立财富之基，守修行之魂。
 
